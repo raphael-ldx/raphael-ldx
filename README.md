@@ -1,4 +1,4 @@
-### Raphael Ladoux — Développeur Python & IA
+### Raphael Ladoux — Ingénieur IA & Python
 
 Master Informatique parcours Machine Learning (Université de Bordeaux) · Titre RNCP 7 Ingénieur IA (OpenClassrooms).
 Je construis des logiciels complets pour des utilisateurs qui ne sont pas informaticiens : les données restent chez eux, chaque calcul est vérifié.
